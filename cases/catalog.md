@@ -1,10 +1,10 @@
-# Project Catalog
+# 🗂️ Project Catalog
 
 ← Back to [index](../README.md) · Featured cases: [featured.md](featured.md)
 
 Everything else I have built, grouped by theme. Most source code is private (commercial products, client work, internal tooling); this catalog documents the work itself — what each project is, the main technologies and its status. Entries marked *prototype/experiment* were explorations, and duplicate repositories are grouped as iterations of the same project.
 
-## AI agents & automation
+## 🤖 AI agents & automation
 
 - **agencia-ia-mago** — AI agency project scaffold with agent-framework configuration. JavaScript. *Prototype.*
 - **pack-n8n** — Web front end to browse, search and manage a large library of n8n automation workflows: dashboard with statistics, full-text search with filters, workflow detail with JSON view/download and diagrams. React, TypeScript, Vite, Tailwind CSS, FastAPI backend. *Working tool.*
@@ -13,7 +13,7 @@ Everything else I have built, grouped by theme. Most source code is private (com
 - **Mi-Nutri-AI** — AI nutrition application prototype. JavaScript, React, Vite. *Prototype.*
 - **n8n-ffmpeg-mago** *(public)* — Automated installer that adds FFmpeg inside n8n containers running under Docker Swarm, with OS detection (Alpine vs Debian/Ubuntu), dependency handling and install verification. Shell. https://github.com/magoautomacoes/n8n-ffmpeg-mago
 
-## SaaS & software products
+## 💻 SaaS & software products
 
 - **Clavion Security** (`clavion-security`) — Productized offensive-security service: continuous pentest and vulnerability validation with deterministic proof, signed technical reports and automated delta retesting, aimed at vendor-risk and compliance needs. Java 21, Spring Modulith modular monolith, Docker. *Product in development.*
 - **Mundo Delas platform** (`Mundo-Delas-SAAS`, `mundo-delas-chatwoot`, `mundo-delas-saas-legacy`, `mundo-delas-saas-zyzz`, `mundo-delas-pro`, `mundodelas`, `Presta--o-de-Servi-os---Mundo-Delas`) — Iterations of an omnichannel customer-service platform for aesthetic clinics, including a customized Chatwoot fork and earlier SaaS versions. TypeScript and Ruby (Chatwoot). *Multiple iterations of the same product line; some repositories are empty placeholders.*
@@ -26,13 +26,13 @@ Everything else I have built, grouped by theme. Most source code is private (com
 - **easy-app-sparkle** — Mobile UX/UI improvement prototype built with an AI app builder. TypeScript. *Prototype.*
 - **fonteca-historico** — Indexing and querying of Brazilian public data sources, starting with the Receita Federal CNPJ registry; companion to the open-source [fonteca](featured.md#fonteca--public-business-registry-radar-open-source). Go. *Private companion project.*
 
-## Chatbots & messaging
+## 💬 Chatbots & messaging
 
 - **Wharify** (`wharify`) — High-performance WhatsApp API gateway built from scratch: interactive messages (buttons, lists, carousels), per-instance proxy support, rate limiting with warmup and health monitoring to reduce ban risk, designed to run at zero infrastructure cost on a free-tier ARM cloud instance. Go, whatsmeow, Gin, PostgreSQL, Docker, GitHub Actions. *Working infrastructure project.*
 - **pacheco-hero-bot** — Chatbot web project. TypeScript, React, Vite, Tailwind CSS. *Prototype.*
 - **GlowZap Beauty** (`glow-zap-beauty`, `glow-zap-beauty-81630`, `glowzapmvp`) — Iterations of a WhatsApp-oriented beauty-business application built with an AI app builder. TypeScript. *Prototypes; one repository is empty.*
 
-## Marketing, funnels & content platforms
+## 📈 Marketing, funnels & content platforms
 
 - **projeto-blue-bird** — "IG Machine": Instagram-driven digital-product sales system. JavaScript. *Marketing automation project.*
 - **pagvsl** — Hybrid web + server-side tracking architecture (Google Tag Manager) for Wizard Academy sales pages, built to improve marketing data quality and campaign ROAS measurement, with technical documentation and monitoring guides. HTML/CSS/JavaScript. *Implemented marketing infrastructure.*
@@ -43,11 +43,11 @@ Everything else I have built, grouped by theme. Most source code is private (com
 - **la-bebida-biblica** and **app-biblical-drink** — Iterations of a Spanish-language digital-product web app with a streaming-style members platform, tiered access and payment webhooks. TypeScript, Next.js, Tailwind CSS, Supabase. *Product iterations.*
 - **el-celular-confiscado** — Interactive narrative experience web app. TypeScript.
 
-## Experiments & prototypes
+## 🧪 Experiments & prototypes
 
 - **TributoIA front-end iteration** (`tributo-ai-mago`) — Earlier AI-app-builder front end for the [TributoIA](featured.md#tributoia--tax-copilot-with-rag) concept; superseded by the Python implementation. TypeScript, React, Vite, Supabase. *Superseded iteration.*
 
-## Infrastructure & internal tooling
+## 🛠️ Infrastructure & internal tooling
 
 - **Internal backup/automation infrastructure (private)** — Three private repositories holding backups and internal automation configuration. Details intentionally omitted.
 - **magoautomacoes** *(public)* — The GitHub profile repository itself: profile README positioning, featured work and links. https://github.com/magoautomacoes

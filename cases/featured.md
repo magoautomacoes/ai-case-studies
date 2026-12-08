@@ -1,10 +1,12 @@
-# Featured Case Studies
+# ⭐ Featured Case Studies
 
 ← Back to [index](../README.md) · Full catalog: [catalog.md](catalog.md)
 
 ---
 
 ## Recuperify — Sales Recovery SaaS
+
+![SaaS](https://img.shields.io/badge/SaaS-solo--built-blueviolet?style=flat-square) ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Redis](https://img.shields.io/badge/Redis_Queues-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Problem.** Digital-product sellers lose revenue when buyers abandon checkout or fail to pay. Manual follow-up does not scale, and generic reminder tools do not adapt the message to the buyer or the product.
 
@@ -21,6 +23,22 @@
 - **Messaging:** Evolution API for WhatsApp, plus email and SMS channels
 - **Infrastructure:** Docker on cloud servers
 
+**Flow.**
+
+```mermaid
+flowchart LR
+    A[🛒 Checkout event] -->|webhook| B[NestJS API]
+    B --> C[(PostgreSQL)]
+    B --> D[Redis / BullMQ queues]
+    D --> E[🤖 AI-personalized campaign]
+    E --> F[💬 WhatsApp]
+    E --> G[📧 Email]
+    E --> H[📱 SMS]
+    F --> I[💸 Recovered sale]
+    G --> I
+    H --> I
+```
+
 **Key decisions.**
 
 - Queue-based processing (Redis/BullMQ) instead of synchronous sending, so bursts of checkout events do not block the API and retries are controlled.
@@ -32,6 +50,8 @@
 ---
 
 ## TributoIA — Tax Copilot with RAG
+
+![RAG](https://img.shields.io/badge/RAG-official_legislation_only-blue?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Guardrails](https://img.shields.io/badge/guardrails-mandatory_citations-success?style=flat-square)
 
 **Problem.** Brazil's tax reform (IBS/CBS transition) forces accountants, fiscal BPOs and tax teams to interpret new legislation constantly. Generic chatbots hallucinate legal answers — unacceptable in a regulated domain.
 
@@ -47,6 +67,22 @@
 - **Outputs:** technical notes exported to PDF and DOCX
 - **Governance:** mandatory legal citation on every answer, risk classification (low/medium/high), preventive inconsistency alerts and an immutable audit log of operations
 
+**Flow.**
+
+```mermaid
+flowchart LR
+    A[🧾 NF-e / NFC-e XML] --> B[Parser]
+    B --> C[FastAPI service]
+    D[📚 Official legislation] --> E[Embeddings]
+    E --> F[(ChromaDB)]
+    C --> F
+    F --> G[🤖 RAG answer]
+    G --> H[⚖️ Mandatory legal citation]
+    H --> I[🚦 Risk classification]
+    I --> J[📑 Technical note PDF/DOCX]
+    C --> K[📝 Immutable audit log]
+```
+
 **Key decisions.**
 
 - Guardrails by design: answers must cite the legal source, and the product explicitly refuses to act as the decision-maker — the right boundary for AI in a regulated workflow.
@@ -58,6 +94,8 @@
 ---
 
 ## IdeaForge — Multi-Agent Idea Validation
+
+![Multi-agent](https://img.shields.io/badge/multi--agent-12_mentors-blueviolet?style=flat-square) ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 **Problem.** Founders validate business ideas with gut feeling or a single generic AI opinion. Structured, multi-perspective evaluation is expensive and slow.
 
@@ -72,6 +110,19 @@
 - **Data:** Supabase (PostgreSQL with row-level security)
 - **Deploy:** Vercel
 
+**Flow.**
+
+```mermaid
+flowchart LR
+    A[💡 Business idea] --> B[Founder profile context]
+    B --> C[🧠 12 virtual mentors in parallel]
+    C --> D[📊 Consolidated score]
+    C --> E[🥊 Debate mode: positions + rebuttals]
+    E --> D
+    D --> F{STRONG_GO → NO_GO}
+    F --> G[🚀 6-stage validation pipeline]
+```
+
 **Key decisions.**
 
 - Parallel mentor evaluation with a consolidated verdict instead of one blended answer, so disagreement stays visible.
@@ -83,6 +134,8 @@
 ---
 
 ## fonteca — Public Business Registry Radar (Open Source)
+
+![Open source](https://img.shields.io/badge/open_source-public-success?style=flat-square) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Self-hosted](https://img.shields.io/badge/self--hosted-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **Problem.** Finding newly opened companies in Brazil means digging through the Receita Federal public registry manually — slow, and impossible to monitor continuously.
 
@@ -97,6 +150,8 @@
 ---
 
 ## Mago Automações / The Wizard Academy — AI Education Business
+
+![Students](https://img.shields.io/badge/students-5%2C000%2B-success?style=flat-square) ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
 
 **Problem.** Entrepreneurs, freelancers and agencies want to use AI and automation but are blocked by tooling complexity and generic, theory-heavy courses.
 
@@ -118,6 +173,8 @@
 ---
 
 ## Enterprise AI Automation (Confidential Employer — R&D)
+
+![Confidential](https://img.shields.io/badge/confidential-general_terms_only-lightgrey?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-internal_knowledge-blue?style=flat-square)
 
 **Context.** Internal AI automation work inside a company's research & development team. Employer, projects and internal details are confidential and intentionally omitted.
 
